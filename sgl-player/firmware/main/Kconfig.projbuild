@@ -1,0 +1,85 @@
+menu "SGL Player board"
+
+    config PLAYER_LCD_CS
+        int "CO5300 QSPI chip select GPIO"
+        range -1 63
+        default -1
+
+    config PLAYER_LCD_CLK
+        int "CO5300 QSPI clock GPIO"
+        range -1 63
+        default -1
+
+    config PLAYER_LCD_D0
+        int "CO5300 QSPI D0 GPIO"
+        range -1 63
+        default -1
+
+    config PLAYER_LCD_D1
+        int "CO5300 QSPI D1 GPIO"
+        range -1 63
+        default -1
+
+    config PLAYER_LCD_D2
+        int "CO5300 QSPI D2 GPIO"
+        range -1 63
+        default -1
+
+    config PLAYER_LCD_D3
+        int "CO5300 QSPI D3 GPIO"
+        range -1 63
+        default -1
+
+    config PLAYER_LCD_RST
+        int "CO5300 active-low reset GPIO (-1 for software reset)"
+        range -1 63
+        default -1
+
+    config PLAYER_LCD_TE
+        int "CO5300 rising-edge TE GPIO (-1 to disable)"
+        range -1 63
+        default -1
+
+    config PLAYER_LCD_VCI_EN
+        int "AMOLED active-high supply enable GPIO (-1 if always powered)"
+        range -1 63
+        default -1
+
+    config PLAYER_LCD_CLOCK_MHZ
+        int "CO5300 QSPI clock in MHz"
+        range 10 80
+        default 40
+
+    config PLAYER_LCD_STRIP_ROWS
+        int "Maximum full-width rows per RGB565 DMA buffer"
+        range 4 40
+        default 16
+
+    config PLAYER_TOUCH_SDA
+        int "CST820 I2C SDA GPIO (-1 to disable touch)"
+        range -1 63
+        default -1
+
+    config PLAYER_TOUCH_SCL
+        int "CST820 I2C SCL GPIO (-1 to disable touch)"
+        range -1 63
+        default -1
+
+    config PLAYER_TOUCH_RST
+        int "CST820 active-low reset GPIO (-1 if reset externally)"
+        range -1 63
+        default -1
+
+    config PLAYER_TOUCH_SWAP_XY
+        bool "Swap CST820 X and Y"
+        default n
+
+    config PLAYER_TOUCH_MIRROR_X
+        bool "Mirror CST820 X after swapping"
+        default n
+
+    config PLAYER_TOUCH_MIRROR_Y
+        bool "Mirror CST820 Y after swapping"
+        default n
+
+endmenu

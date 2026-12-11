@@ -1,0 +1,12 @@
+SGL's scalable character bank uses Noto Sans Light, Noto Sans CJK SC Light,
+and the script-specific Noto Sans Light faces for Arabic, Armenian, Bengali,
+Devanagari, Georgian, Hebrew, and Thai. See OFL-NotoSans.txt and OFL-NotoCJK.txt.
+
+Noto Sans: https://github.com/notofonts/noto-fonts/tree/main/hinted/ttf
+Noto Sans CJK SC: https://github.com/notofonts/noto-cjk/tree/Sans2.004/Sans/OTF/SimplifiedChinese
+
+Run tools/make_unicode_atlas.py using fontTools. Supply the output path,
+NotoSans-Light.ttf, the script-specific Light TTFs, and NotoSansCJKsc-Light.otf
+in that order. The generator includes the union of the fonts' character maps.
+Outlines are normalized to 192 units per em and packed into 4 KiB DEFLATE
+pages so that the application can render any glyph directly at its target size.

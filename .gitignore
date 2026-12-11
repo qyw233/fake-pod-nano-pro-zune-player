@@ -1,0 +1,37 @@
+# SGL 播放器 UI 工程（demo/ + 纯 SGL 固件 + 播放器源码）
+# 设计参考、截图与第三方 SDK 不入库。
+
+# ---- 嵌套的上游仓库（各自独立维护，勿重复纳入）----
+/sgl/
+/sgl-port-esp32/
+/sgl-sim/
+/tools/sgl_font_conv_cli/
+/tools/sgl_image_conv_cli/
+
+# ---- 设计参考与素材（体积大，可另行保存）----
+/ref460/
+/design_extract/
+/shots/
+*.bmp
+
+# ---- 第三方 SDL2 SDK（本地安装，不入库）----
+/tools/SDL2*/
+*.dll
+*.a
+*.lib
+
+# ---- 构建产物 ----
+**/build/
+**/managed_components/
+*.o
+*.obj
+*.elf
+*.map
+*.bin.tmp
+
+# ---- 系统与编辑器 ----
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/
+*.swp

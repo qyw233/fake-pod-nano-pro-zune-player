@@ -1,0 +1,5 @@
+# Name, Type, SubType, Offset, Size, Flags
+nvs,data,nvs,0x9000,20K,
+app0,app,ota_0,0x10000,10M,
+spiffs,data,spiffs,0xa10000,6016K,
+coredump,data,coredump,0xff0000,64K,

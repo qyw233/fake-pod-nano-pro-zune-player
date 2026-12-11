@@ -1,0 +1,2 @@
+[test] tapped pause and 70% seek through sgl_event_pos_input
+[ui] snapshot written
